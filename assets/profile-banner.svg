@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title">
+  <title id="title">Ugi · Web apps for multilingual search and text comparison</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#151735"/>
+      <stop offset="1" stop-color="#30245b"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#ded4ff" stroke-opacity=".13"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="248" rx="24" fill="url(#background)"/>
+  <rect x="600" width="336" height="248" fill="url(#grid)"/>
+  <path d="M0 211H240L282 248H0Z" fill="#a78bfa" opacity=".16"/>
+  <path d="M856 0H960V88H912Z" fill="#f9a8d4" opacity=".18"/>
+  <g fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="710" cy="102" r="27" stroke="#67e8f9"/>
+    <path d="m731 123 19 19" stroke="#67e8f9"/>
+    <path d="M802 89h78m-78 32h54m-54 32h65" stroke="#d8b4fe"/>
+  </g>
+  <path d="M677 174h19m-9.5-9.5v19m188 0h18" fill="none" stroke="#f9a8d4" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="52" y="111" fill="#fff" font-size="60" font-weight="750">Hi, I’m Ugi.</text>
+    <text x="55" y="154" fill="#e2dbff" font-size="23">I build web apps for multilingual search</text>
+    <text x="55" y="185" fill="#e2dbff" font-size="23">and browser-based text comparison.</text>
+  </g>
+</svg>
