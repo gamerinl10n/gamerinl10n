@@ -1,19 +1,32 @@
-# Hi, I’m Ugi.
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Hi, I’m Ugi. I build web apps for multilingual search and browser-based text comparison." width="100%">
+</p>
 
-I build web apps for multilingual search and browser-based text comparison.
-
-[Portfolio](https://forgamersbygamers.com/)
+<p align="center">
+  <a href="https://forgamersbygamers.com/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7452cc?style=for-the-badge"></a>
+  <a href="https://www.arknightsindex.com/"><img alt="Arknights Index" src="https://img.shields.io/badge/Arknights%20Index-087e8b?style=for-the-badge"></a>
+  <a href="https://l10ndiff.com/"><img alt="L10N Diff" src="https://img.shields.io/badge/L10N%20Diff-ad3b77?style=for-the-badge"></a>
+</p>
 
 ## Selected projects
 
-### Arknights Index
+| Project | What it does | Explore |
+| --- | --- | --- |
+| **Arknights Index** | Search game dialogue in Korean, Chinese, Japanese, and English. Trace results to the source file, line, and story branch. | [Live app](https://www.arknightsindex.com/) · [Source](https://github.com/gamerinl10n/Arknights_Index) |
+| **L10N Diff** | Compare large text files in the browser. A Web Worker aligns rows, and virtual scrolling keeps long results easy to navigate. | [Live app](https://l10ndiff.com/) |
 
-Search game dialogue in Korean, Chinese, Japanese, and English. Open the surrounding dialogue and trace each result to its source file, line, and story branch.
+## Built with
 
-[Live app](https://www.arknightsindex.com/) · [Source code](https://github.com/gamerinl10n/Arknights_Index)
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-4b5563?style=for-the-badge&logo=flask&logoColor=white">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-176b87?style=for-the-badge&logo=sqlite&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-8a6200?style=for-the-badge&logo=javascript&logoColor=white">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-34245f?style=for-the-badge&logo=vercel&logoColor=white">
+</p>
 
-### L10N Diff
+## GitHub activity
 
-Compare large text files in the browser and copy changes into a spreadsheet. A Web Worker aligns rows, and virtual scrolling keeps long results navigable.
-
-[Live app](https://l10ndiff.com/)
+<a href="https://github.com/gamerinl10n">
+  <img alt="Recent GitHub contribution activity for gamerinl10n" src="https://github-readme-activity-graph.vercel.app/graph?username=gamerinl10n&amp;bg_color=211b3a&amp;color=e9ddff&amp;line=c4a7ff&amp;point=67e8f9&amp;hide_border=true&amp;hide_title=true" width="100%">
+</a>
