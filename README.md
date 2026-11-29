@@ -8,7 +8,19 @@
   <a href="https://l10ndiff.com/"><img alt="L10N Diff" src="https://img.shields.io/badge/L10N%20Diff-ad3b77?style=for-the-badge"></a>
 </p>
 
+## GitHub at a glance
+
+<p align="center">
+  <img alt="GitHub stats for Ugi" src="https://github-readme-stats.vercel.app/api?username=gamerinl10n&amp;theme=tokyonight&amp;hide_rank=true&amp;show_icons=true" width="48%">
+  <img alt="Most used languages across public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gamerinl10n&amp;theme=tokyonight&amp;layout=compact" width="48%">
+</p>
+
 ## Selected projects
+
+<p align="center">
+  <a href="https://www.arknightsindex.com/"><img src="./assets/arknights-index-preview.jpg" alt="Arknights Index live app screenshot. Open the multilingual dialogue search." width="48%"></a>
+  <a href="https://l10ndiff.com/"><img src="./assets/l10n-diff-preview.jpg" alt="L10N Diff live app screenshot. Open the side-by-side text comparison." width="48%"></a>
+</p>
 
 | Project | What it does | Explore |
 | --- | --- | --- |
