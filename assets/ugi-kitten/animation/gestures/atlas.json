@@ -1,0 +1,67 @@
+{
+  "layout": "horizontal",
+  "loop": true,
+  "clips": [
+    {
+      "image": "ear-flick.png",
+      "pivotPx": [
+        91,
+        142.1
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "durationMs": [
+        600,
+        75,
+        85,
+        75,
+        85,
+        480
+      ]
+    },
+    {
+      "image": "tail-swish.png",
+      "pivotPx": [
+        96,
+        152.3
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "durationMs": [
+        120,
+        120,
+        160,
+        120,
+        120,
+        120,
+        160,
+        120
+      ]
+    },
+    {
+      "image": "paw-wave.png",
+      "pivotPx": [
+        107.2,
+        137
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "durationMs": [
+        200,
+        100,
+        120,
+        100,
+        100,
+        120,
+        100,
+        300
+      ]
+    }
+  ]
+}

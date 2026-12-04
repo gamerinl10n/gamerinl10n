@@ -1,0 +1,119 @@
+{
+  "canvas": [
+    444,
+    444
+  ],
+  "origin": "top-left",
+  "units": "px",
+  "layerOffset": [
+    0,
+    0
+  ],
+  "pivot": [
+    222,
+    350
+  ],
+  "order": [
+    "base",
+    "eyes",
+    "mouth"
+  ],
+  "layers": {
+    "base": "base.png",
+    "eyes-open": "eyes-open.png",
+    "eyes-half": "eyes-half.png",
+    "eyes-closed": "eyes-closed.png",
+    "mouth-rest": "mouth-rest.png",
+    "mouth-small": "mouth-small.png",
+    "mouth-wide": "mouth-wide.png"
+  },
+  "preview": [
+    {
+      "eyes": "eyes-open",
+      "mouth": "mouth-rest",
+      "durationMs": 1500
+    },
+    {
+      "eyes": "eyes-half",
+      "mouth": "mouth-rest",
+      "durationMs": 75
+    },
+    {
+      "eyes": "eyes-closed",
+      "mouth": "mouth-rest",
+      "durationMs": 100
+    },
+    {
+      "eyes": "eyes-half",
+      "mouth": "mouth-rest",
+      "durationMs": 75
+    },
+    {
+      "eyes": "eyes-open",
+      "mouth": "mouth-rest",
+      "durationMs": 300
+    },
+    {
+      "eyes": "eyes-open",
+      "mouth": "mouth-small",
+      "durationMs": 130
+    },
+    {
+      "eyes": "eyes-open",
+      "mouth": "mouth-wide",
+      "durationMs": 170
+    },
+    {
+      "eyes": "eyes-open",
+      "mouth": "mouth-small",
+      "durationMs": 110
+    },
+    {
+      "eyes": "eyes-open",
+      "mouth": "mouth-rest",
+      "durationMs": 480
+    }
+  ],
+  "clips": {
+    "blink": [
+      [
+        "eyes-open",
+        2200
+      ],
+      [
+        "eyes-half",
+        75
+      ],
+      [
+        "eyes-closed",
+        100
+      ],
+      [
+        "eyes-half",
+        75
+      ]
+    ],
+    "talk": [
+      [
+        "mouth-rest",
+        250
+      ],
+      [
+        "mouth-small",
+        130
+      ],
+      [
+        "mouth-wide",
+        170
+      ],
+      [
+        "mouth-small",
+        110
+      ],
+      [
+        "mouth-rest",
+        220
+      ]
+    ]
+  }
+}
