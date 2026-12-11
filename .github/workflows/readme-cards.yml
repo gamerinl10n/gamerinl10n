@@ -36,30 +36,65 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '22'
-      - name: Generate images
+      - name: Prepare card options
+        id: cards
         working-directory: .card-renderer
         run: |
           npm ci
           bash scripts/install-profile-fonts.sh
-          node --input-type=module <<'JS'
-          import { mkdir, writeFile } from 'node:fs/promises';
-          import { fetchCardSvg, parseCardRequest, renderCard } from './card.js';
+          node --input-type=module >> "$GITHUB_OUTPUT" <<'JS'
+          import { parseCardRequest } from './card.js';
 
+          // The public github-readme-stats instance is paused, so the cards are generated
+          // below by the official action. Reuse the renderer's option and colour handling.
           const user = process.env.GITHUB_REPOSITORY_OWNER;
           const cards = [
             ['stats', '/api', 'show_icons=true&hide_rank=true&line_height=20'],
             ['languages', '/api/top-langs/', 'layout=compact&langs_count=6'],
           ];
-          const output = await Promise.all(cards.map(async ([name, path, options]) => {
+          for (const [name, path, options] of cards) {
             const src = 'https://github-readme-stats.vercel.app' + path + '?username=' + encodeURIComponent(user) + '&' + options;
             const query = new URLSearchParams({
               src, font: process.env.CARD_FONT, theme: process.env.CARD_THEME, palette: process.env.CARD_PALETTE,
             });
-            const { url, font, theme, kind, palette } = parseCardRequest('/api/card?' + query);
-            return [name, renderCard(await fetchCardSvg(url), font, theme, kind, palette)];
-          }));
+            console.log(name + '=' + parseCardRequest('/api/card?' + query).url.searchParams);
+          }
+          JS
+      - name: Generate stats source card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: ${{ steps.cards.outputs.stats }}
+          path: .card-renderer/source/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: 'true'
+      - name: Generate languages source card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: ${{ steps.cards.outputs.languages }}
+          path: .card-renderer/source/languages.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: 'true'
+      - name: Render images
+        working-directory: .card-renderer
+        run: |
+          node --input-type=module <<'JS'
+          import { mkdir, readFile, writeFile } from 'node:fs/promises';
+          import { parseCardRequest, renderCard } from './card.js';
+
+          const user = process.env.GITHUB_REPOSITORY_OWNER;
+          const cards = [['stats', '/api'], ['languages', '/api/top-langs/']];
           await mkdir('../.github/readme-cards', { recursive: true });
-          await Promise.all(output.map(([name, png]) => writeFile('../.github/readme-cards/' + name + '.png', png)));
+          for (const [name, path] of cards) {
+            const src = 'https://github-readme-stats.vercel.app' + path + '?username=' + encodeURIComponent(user);
+            const query = new URLSearchParams({
+              src, font: process.env.CARD_FONT, theme: process.env.CARD_THEME, palette: process.env.CARD_PALETTE,
+            });
+            const { font, theme, kind, palette } = parseCardRequest('/api/card?' + query);
+            const svg = await readFile('source/' + name + '.svg', 'utf8');
+            await writeFile('../.github/readme-cards/' + name + '.png', renderCard(svg, font, theme, kind, palette));
+          }
           JS
       - name: Commit changed images
         run: |
