@@ -3,4 +3,6 @@
   <a href="https://github.com/gamerinl10n?tab=repositories"><img width="47%" alt="Most used languages in public repositories" src=".github/readme-cards/languages.png"></a>
   <br>
   <a href="https://github.com/gamerinl10n/codegrass"><img width="94.5%" alt="solved.ac activity for gamerinl10n" src="https://codegrass.vercel.app/api/grass?handle=gamerinl10n&amp;style=forest"></a>
+  <br>
+  <a href="https://boj-badge-studio.vercel.app"><img alt="solved.ac tier for gamerinl10n" src="https://boj-badge-studio.vercel.app/api/badge?handle=gamerinl10n"></a>
 </p>
