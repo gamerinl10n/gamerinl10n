@@ -4,5 +4,5 @@
   <br>
   <a href="https://github.com/gamerinl10n/codegrass"><img width="94.5%" alt="solved.ac activity for gamerinl10n" src="https://codegrass.vercel.app/api/grass?handle=gamerinl10n&amp;style=winter-forest"></a>
   <br>
-  <a href="https://boj-badge-studio.vercel.app"><img width="94.5%" alt="solved.ac tier for gamerinl10n" src="https://boj-badge-studio.vercel.app/api/badge?handle=gamerinl10n&amp;width=full"></a>
+  <a href="https://boj-badge-studio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://boj-badge-studio.vercel.app/api/badge?handle=gamerinl10n&amp;width=full&amp;motion=ranked&amp;palette=forest&amp;progress=1&amp;theme=dark"><img width="94.5%" alt="solved.ac tier for gamerinl10n" src="https://boj-badge-studio.vercel.app/api/badge?handle=gamerinl10n&amp;width=full&amp;motion=ranked&amp;palette=forest&amp;progress=1&amp;theme=light&amp;color=347964"></picture></a>
 </p>
