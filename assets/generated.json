@@ -1,0 +1,202 @@
+{
+  "assets/characters/ugi-kitten/poses/hires/point-left.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "c217eff8-5aa1-45c6-a4af-9acf20e06087",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "1024x1024"
+  },
+  "assets/characters/ugi-kitten/poses/point-left.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "c217eff8-5aa1-45c6-a4af-9acf20e06087",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "444x444",
+    "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+  },
+  "assets/characters/ugi-kitten/poses/hires/point-right.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "d23baaec-8d2a-42b4-8fb0-35669058c2ee",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "1024x1024"
+  },
+  "assets/characters/ugi-kitten/poses/point-right.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "d23baaec-8d2a-42b4-8fb0-35669058c2ee",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "444x444",
+    "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+  },
+  "assets/characters/ugi-kitten/poses/hires/wave.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "b456abb6-c194-4301-b4be-431cdef769af",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "1024x1024"
+  },
+  "assets/characters/ugi-kitten/poses/wave.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "b456abb6-c194-4301-b4be-431cdef769af",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "444x444",
+    "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+  },
+  "assets/characters/ugi-kitten/poses/hires/think.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "2a00d7b3-1d32-4a24-9e8c-4fa2179f48c6",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "1024x1024"
+  },
+  "assets/characters/ugi-kitten/poses/think.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "2a00d7b3-1d32-4a24-9e8c-4fa2179f48c6",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "444x444",
+    "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+  },
+  "assets/characters/ugi-kitten/poses/hires/surprised.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "3e63a084-25bd-4a42-b4ff-72996b727a41",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "1024x1024"
+  },
+  "assets/characters/ugi-kitten/poses/surprised.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "3e63a084-25bd-4a42-b4ff-72996b727a41",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "444x444",
+    "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+  },
+  "assets/characters/ugi-kitten/poses/hires/cheer.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "9e1ff6d7-9220-44e0-845a-cb7c771e39b9",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "흰 배경 → 자동 누끼",
+    "size": "1024x1024"
+  },
+  "assets/characters/ugi-kitten/poses/cheer.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "9e1ff6d7-9220-44e0-845a-cb7c771e39b9",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "흰 배경 → 자동 누끼",
+    "size": "444x444",
+    "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+  },
+  "assets/characters/ugi-kitten/poses/hires/hold-card.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "2b5099df-cb86-401e-beac-61297b285543",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "1024x1024"
+  },
+  "assets/characters/ugi-kitten/poses/hold-card.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-17",
+    "job_id": "2b5099df-cb86-401e-beac-61297b285543",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "투명",
+    "size": "444x444",
+    "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+  },
+  "assets/characters/ugi-kitten/poses/hires/worried.png": {
+    "tool": "Higgsfield",
+    "model": "nano_banana_2",
+    "date": "2026-12-17",
+    "job_id": "8f5ae8f4-9b63-4050-bfd1-22c3f1237b40",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "흰 배경 → 자동 누끼",
+    "size": "1024x1024"
+  },
+  "assets/characters/ugi-kitten/poses/worried.png": {
+    "tool": "Higgsfield",
+    "model": "nano_banana_2",
+    "date": "2026-12-17",
+    "job_id": "8f5ae8f4-9b63-4050-bfd1-22c3f1237b40",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/sheets/body-views-sheet.png"
+    ],
+    "background": "흰 배경 → 자동 누끼",
+    "size": "444x444",
+    "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "note": "scripts/build_asset_index.py가 만든다. 직접 고치지 말 것.",
-  "count": 71,
+  "count": 87,
   "items": [
     {
       "path": "assets/branding/profile-banner.svg",
@@ -478,6 +478,382 @@
       "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/parts/tail-question.png",
       "width": 444,
       "height": 443
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/cheer.png",
+      "id": "characters.ugi-kitten.poses.cheer",
+      "character": "ugi-kitten",
+      "kind": "body-pose",
+      "use": "설명용 전신 자세 (생성 에셋, body/와 같은 444×444·기준선)",
+      "bytes": 121837,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/cheer.png",
+      "width": 444,
+      "height": 444,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "9e1ff6d7-9220-44e0-845a-cb7c771e39b9",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "흰 배경 → 자동 누끼",
+        "size": "444x444",
+        "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/hires/cheer.png",
+      "id": "characters.ugi-kitten.poses.hires.cheer",
+      "character": "ugi-kitten",
+      "kind": "body-pose-hires",
+      "use": "설명용 전신 자세 고해상도 원본 (1024×1024, 생성 에셋)",
+      "bytes": 735968,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/hires/cheer.png",
+      "width": 1024,
+      "height": 1024,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "9e1ff6d7-9220-44e0-845a-cb7c771e39b9",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "흰 배경 → 자동 누끼",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/hires/hold-card.png",
+      "id": "characters.ugi-kitten.poses.hires.hold-card",
+      "character": "ugi-kitten",
+      "kind": "body-pose-hires",
+      "use": "설명용 전신 자세 고해상도 원본 (1024×1024, 생성 에셋)",
+      "bytes": 1021884,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/hires/hold-card.png",
+      "width": 1024,
+      "height": 1024,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "2b5099df-cb86-401e-beac-61297b285543",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/hires/point-left.png",
+      "id": "characters.ugi-kitten.poses.hires.point-left",
+      "character": "ugi-kitten",
+      "kind": "body-pose-hires",
+      "use": "설명용 전신 자세 고해상도 원본 (1024×1024, 생성 에셋)",
+      "bytes": 1019952,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/hires/point-left.png",
+      "width": 1024,
+      "height": 1024,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "c217eff8-5aa1-45c6-a4af-9acf20e06087",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/hires/point-right.png",
+      "id": "characters.ugi-kitten.poses.hires.point-right",
+      "character": "ugi-kitten",
+      "kind": "body-pose-hires",
+      "use": "설명용 전신 자세 고해상도 원본 (1024×1024, 생성 에셋)",
+      "bytes": 565625,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/hires/point-right.png",
+      "width": 1024,
+      "height": 1024,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "d23baaec-8d2a-42b4-8fb0-35669058c2ee",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/hires/surprised.png",
+      "id": "characters.ugi-kitten.poses.hires.surprised",
+      "character": "ugi-kitten",
+      "kind": "body-pose-hires",
+      "use": "설명용 전신 자세 고해상도 원본 (1024×1024, 생성 에셋)",
+      "bytes": 912162,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/hires/surprised.png",
+      "width": 1024,
+      "height": 1024,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "3e63a084-25bd-4a42-b4ff-72996b727a41",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/hires/think.png",
+      "id": "characters.ugi-kitten.poses.hires.think",
+      "character": "ugi-kitten",
+      "kind": "body-pose-hires",
+      "use": "설명용 전신 자세 고해상도 원본 (1024×1024, 생성 에셋)",
+      "bytes": 1016236,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/hires/think.png",
+      "width": 1024,
+      "height": 1024,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "2a00d7b3-1d32-4a24-9e8c-4fa2179f48c6",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/hires/wave.png",
+      "id": "characters.ugi-kitten.poses.hires.wave",
+      "character": "ugi-kitten",
+      "kind": "body-pose-hires",
+      "use": "설명용 전신 자세 고해상도 원본 (1024×1024, 생성 에셋)",
+      "bytes": 508052,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/hires/wave.png",
+      "width": 1024,
+      "height": 1024,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "b456abb6-c194-4301-b4be-431cdef769af",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/hires/worried.png",
+      "id": "characters.ugi-kitten.poses.hires.worried",
+      "character": "ugi-kitten",
+      "kind": "body-pose-hires",
+      "use": "설명용 전신 자세 고해상도 원본 (1024×1024, 생성 에셋)",
+      "bytes": 918811,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/hires/worried.png",
+      "width": 1024,
+      "height": 1024,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "nano_banana_2",
+        "date": "2026-12-17",
+        "job_id": "8f5ae8f4-9b63-4050-bfd1-22c3f1237b40",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "흰 배경 → 자동 누끼",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/hold-card.png",
+      "id": "characters.ugi-kitten.poses.hold-card",
+      "character": "ugi-kitten",
+      "kind": "body-pose",
+      "use": "설명용 전신 자세 (생성 에셋, body/와 같은 444×444·기준선)",
+      "bytes": 116644,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/hold-card.png",
+      "width": 444,
+      "height": 444,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "2b5099df-cb86-401e-beac-61297b285543",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "444x444",
+        "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/point-left.png",
+      "id": "characters.ugi-kitten.poses.point-left",
+      "character": "ugi-kitten",
+      "kind": "body-pose",
+      "use": "설명용 전신 자세 (생성 에셋, body/와 같은 444×444·기준선)",
+      "bytes": 116851,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/point-left.png",
+      "width": 444,
+      "height": 444,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "c217eff8-5aa1-45c6-a4af-9acf20e06087",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "444x444",
+        "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/point-right.png",
+      "id": "characters.ugi-kitten.poses.point-right",
+      "character": "ugi-kitten",
+      "kind": "body-pose",
+      "use": "설명용 전신 자세 (생성 에셋, body/와 같은 444×444·기준선)",
+      "bytes": 114818,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/point-right.png",
+      "width": 444,
+      "height": 444,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "d23baaec-8d2a-42b4-8fb0-35669058c2ee",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "444x444",
+        "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/surprised.png",
+      "id": "characters.ugi-kitten.poses.surprised",
+      "character": "ugi-kitten",
+      "kind": "body-pose",
+      "use": "설명용 전신 자세 (생성 에셋, body/와 같은 444×444·기준선)",
+      "bytes": 122348,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/surprised.png",
+      "width": 444,
+      "height": 444,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "3e63a084-25bd-4a42-b4ff-72996b727a41",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "444x444",
+        "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/think.png",
+      "id": "characters.ugi-kitten.poses.think",
+      "character": "ugi-kitten",
+      "kind": "body-pose",
+      "use": "설명용 전신 자세 (생성 에셋, body/와 같은 444×444·기준선)",
+      "bytes": 108113,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/think.png",
+      "width": 444,
+      "height": 444,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "2a00d7b3-1d32-4a24-9e8c-4fa2179f48c6",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "444x444",
+        "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/wave.png",
+      "id": "characters.ugi-kitten.poses.wave",
+      "character": "ugi-kitten",
+      "kind": "body-pose",
+      "use": "설명용 전신 자세 (생성 에셋, body/와 같은 444×444·기준선)",
+      "bytes": 113561,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/wave.png",
+      "width": 444,
+      "height": 444,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-17",
+        "job_id": "b456abb6-c194-4301-b4be-431cdef769af",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "투명",
+        "size": "444x444",
+        "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/poses/worried.png",
+      "id": "characters.ugi-kitten.poses.worried",
+      "character": "ugi-kitten",
+      "kind": "body-pose",
+      "use": "설명용 전신 자세 (생성 에셋, body/와 같은 444×444·기준선)",
+      "bytes": 133460,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/poses/worried.png",
+      "width": 444,
+      "height": 444,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "nano_banana_2",
+        "date": "2026-12-17",
+        "job_id": "8f5ae8f4-9b63-4050-bfd1-22c3f1237b40",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/sheets/body-views-sheet.png"
+        ],
+        "background": "흰 배경 → 자동 누끼",
+        "size": "444x444",
+        "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+      }
     },
     {
       "path": "assets/characters/ugi-kitten/profile/instagram-profile.png",

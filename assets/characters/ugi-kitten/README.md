@@ -7,6 +7,7 @@
 | 폴더 | 내용 | 규격 |
 |---|---|---|
 | [body/](body/) | 전신 8방향: `front`, `front-three-quarter-left/right`, `profile-left/right`, `rear-three-quarter-left/right`, `back` | 444×444 투명 PNG, 기준점 (222, 350) |
+| [poses/](poses/) | 설명용 전신 자세 8종: `point-left`, `point-right`, `wave`, `think`, `surprised`, `cheer`, `hold-card`(빈 카드), `worried`. `hires/`에 1024px 원본 | 444×444, body/와 같은 키·바닥선. **AI 생성**(2026-12-17, [generated.json](../../generated.json)) |
 | [face/](face/) | 얼굴 리그: `base` 위에 `eyes-open/half/closed` 1장 + `mouth-rest/small/wide` 1장. [rig.json](face/rig.json)에 순서·타이밍 | 444×444, 좌상단 (0,0) 정렬 |
 | [expressions/](expressions/) | 얼굴 전체 표정 8종: `neutral`, `curious`, `focused`, `delighted`, `surprised`, `worried`, `sleepy`, `wink` | face와 같은 캔버스 |
 | [parts/](parts/) | 단독 파츠: 귀 2, 앞발 2자세, 꼬리 2자세, 후드, 앞머리 | 각자 여백 포함, 위치·회전축은 장면에서 지정 |

@@ -16,7 +16,8 @@ RAW = "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/"
 # (경로 접두어, 캐릭터, 종류, 용도) — 위에서부터 처음 맞는 규칙을 쓴다.
 RULES = [
     ("characters/ugi-kitten/body/", "ugi-kitten", "body-view", "전신 8방향 정적 원화 (444×444, 기준점 222,350)"),
-    ("characters/ugi-kitten/poses/", "ugi-kitten", "body-pose", "설명용 전신 자세 (생성 에셋, 444×444 정규화)"),
+    ("characters/ugi-kitten/poses/hires/", "ugi-kitten", "body-pose-hires", "설명용 전신 자세 고해상도 원본 (1024×1024, 생성 에셋)"),
+    ("characters/ugi-kitten/poses/", "ugi-kitten", "body-pose", "설명용 전신 자세 (생성 에셋, body/와 같은 444×444·기준선)"),
     ("characters/ugi-kitten/face/", "ugi-kitten", "face-rig", "얼굴 리그 레이어: base 위에 눈 1장 + 입 1장 (444×444)"),
     ("characters/ugi-kitten/expressions/", "ugi-kitten", "expression", "얼굴 전체 표정 (444×444, face-rig와 같은 캔버스)"),
     ("characters/ugi-kitten/parts/", "ugi-kitten", "part", "조합용 단독 파츠 (위치·회전축은 장면에서 지정)"),
@@ -53,7 +54,7 @@ def main():
     items = []
     for root, _, files in os.walk(ASSETS):
         for name in sorted(files):
-            if name in ("index.json",) or name.endswith(".md"):
+            if name in ("index.json", "generated.json") or name.endswith(".md"):
                 continue
             full = os.path.join(root, name)
             rel = os.path.relpath(full, ASSETS).replace(os.sep, "/")
