@@ -198,5 +198,55 @@
     "background": "흰 배경 → 자동 누끼",
     "size": "444x444",
     "note": "hires를 body/front.png와 같은 키(귀 끝~발끝 328px)·바닥선(y=396)에 맞춰 축소·배치"
+  },
+  "assets/characters/side-cast/shiba-lead.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "a513d647-124c-46d8-8f57-b50f624e9304",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거(가장자리 연결 흰색 영역), 1024→768px"
+  },
+  "assets/characters/side-cast/bear-boss.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "b2c0c689-9232-4851-bd4e-b3c63bb24083",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거(가장자리 연결 흰색 영역), 1024→768px"
+  },
+  "assets/characters/side-cast/shiba-lead-nervous.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "791b6bbb-c892-47eb-9901-48f6a081f35a",
+    "references": [
+      "side-cast/shiba-lead.png (job)"
+    ],
+    "post": "흰 배경 제거(가장자리 연결 흰색 영역), 1024→768px"
+  },
+  "assets/characters/side-cast/bear-boss-angry.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "d897be50-a1e9-439c-86ba-8123b7006774",
+    "references": [
+      "side-cast/bear-boss.png (job)"
+    ],
+    "post": "흰 배경 제거(가장자리 연결 흰색 영역), 1024→768px"
+  },
+  "assets/backgrounds/office.jpg": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "97ec4609-7187-4b4d-9b15-5257a50d2aa4",
+    "references": [],
+    "post": "1080×1920 중앙 자르기"
   }
 }

@@ -15,6 +15,10 @@ RAW = "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/"
 
 # (경로 접두어, 캐릭터, 종류, 용도) — 위에서부터 처음 맞는 규칙을 쓴다.
 RULES = [
+    ("characters/side-cast/", "side-cast", "actor", "「우기의 하루」 조연(시바견 리드·곰 그룹장, 표정별 768px 투명 PNG, 우기 그림체로 AI 생성)"),
+    ("backgrounds/", None, "background", "영상 배경 1080×1920 (우기 그림체, AI 생성)"),
+    ("audio/sfx/", None, "sfx", "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)"),
+    ("audio/bgm/", None, "bgm", "배경음악 (CC0, audio/CREDITS.md)"),
     ("characters/ugi-kitten/body/", "ugi-kitten", "body-view", "전신 8방향 정적 원화 (444×444, 기준점 222,350)"),
     ("characters/ugi-kitten/poses/hires/", "ugi-kitten", "body-pose-hires", "설명용 전신 자세 고해상도 원본 (1024×1024, 생성 에셋)"),
     ("characters/ugi-kitten/poses/", "ugi-kitten", "body-pose", "설명용 전신 자세 (생성 에셋, body/와 같은 444×444·기준선)"),

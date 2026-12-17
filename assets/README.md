@@ -34,3 +34,12 @@ GitHub 프로필과 개인 프로젝트에서 쓰는 이미지 모음입니다. 
 | `assets/ugi-ts-cat/vtuber/live2d/` | `assets/characters/ugi-ts-cat/vtuber/live2d/` |
 | `assets/*.jpg`, `cookierun-title.png` | `assets/projects/` |
 | `assets/profile-banner.svg` | `assets/branding/` |
+
+
+## 영상 제작용 공용 에셋 (2026-12-18 추가)
+
+| 경로 | 내용 |
+|---|---|
+| `characters/side-cast/` | 「우기의 하루」 조연. `shiba-lead`(시바견 리드)·`shiba-lead-nervous`(당황), `bear-boss`(곰 그룹장)·`bear-boss-angry`(호통). 우기 그림체로 AI 생성, 생성 기록은 `generated.json` |
+| `backgrounds/office.jpg` | 사무실 배경 1080×1920 |
+| `audio/sfx/`, `audio/bgm/` | 효과음·배경음악. 출처·라이선스(CC0/자체 합성)는 `audio/CREDITS.md` |

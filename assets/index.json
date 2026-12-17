@@ -1,8 +1,135 @@
 {
   "version": 1,
   "note": "scripts/build_asset_index.py가 만든다. 직접 고치지 말 것.",
-  "count": 87,
+  "count": 104,
   "items": [
+    {
+      "path": "assets/audio/bgm/happy-clappy-loop.wav",
+      "id": "audio.bgm.happy-clappy-loop",
+      "character": null,
+      "kind": "bgm",
+      "use": "배경음악 (CC0, audio/CREDITS.md)",
+      "bytes": 3348702,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/bgm/happy-clappy-loop.wav"
+    },
+    {
+      "path": "assets/audio/sfx/boing.wav",
+      "id": "audio.sfx.boing",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 33644,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/boing.wav"
+    },
+    {
+      "path": "assets/audio/sfx/buzz.wav",
+      "id": "audio.sfx.buzz",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 48084,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/buzz.wav"
+    },
+    {
+      "path": "assets/audio/sfx/ding.wav",
+      "id": "audio.sfx.ding",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 27904,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/ding.wav"
+    },
+    {
+      "path": "assets/audio/sfx/pop.wav",
+      "id": "audio.sfx.pop",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 20096,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/pop.wav"
+    },
+    {
+      "path": "assets/audio/sfx/pop2.wav",
+      "id": "audio.sfx.pop2",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 13276,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/pop2.wav"
+    },
+    {
+      "path": "assets/audio/sfx/send.wav",
+      "id": "audio.sfx.send",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 36554,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/send.wav"
+    },
+    {
+      "path": "assets/audio/sfx/shutter.wav",
+      "id": "audio.sfx.shutter",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 13004,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/shutter.wav"
+    },
+    {
+      "path": "assets/audio/sfx/swish.wav",
+      "id": "audio.sfx.swish",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 14120,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/swish.wav"
+    },
+    {
+      "path": "assets/audio/sfx/thud.wav",
+      "id": "audio.sfx.thud",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 24044,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/thud.wav"
+    },
+    {
+      "path": "assets/audio/sfx/type.wav",
+      "id": "audio.sfx.type",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 9402,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/type.wav"
+    },
+    {
+      "path": "assets/audio/sfx/whoosh.wav",
+      "id": "audio.sfx.whoosh",
+      "character": null,
+      "kind": "sfx",
+      "use": "효과음 48kHz WAV (CC0 또는 자체 합성, audio/CREDITS.md)",
+      "bytes": 19020,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/audio/sfx/whoosh.wav"
+    },
+    {
+      "path": "assets/backgrounds/office.jpg",
+      "id": "backgrounds.office",
+      "character": null,
+      "kind": "background",
+      "use": "영상 배경 1080×1920 (우기 그림체, AI 생성)",
+      "bytes": 391839,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/backgrounds/office.jpg",
+      "width": 1080,
+      "height": 1920,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-18",
+        "job_id": "97ec4609-7187-4b4d-9b15-5257a50d2aa4",
+        "references": [],
+        "post": "1080×1920 중앙 자르기"
+      }
+    },
     {
       "path": "assets/branding/profile-banner.svg",
       "id": "branding.profile-banner",
@@ -11,6 +138,92 @@
       "use": "프로필·브랜딩 그래픽",
       "bytes": 1566,
       "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/branding/profile-banner.svg"
+    },
+    {
+      "path": "assets/characters/side-cast/bear-boss-angry.png",
+      "id": "characters.side-cast.bear-boss-angry",
+      "character": "side-cast",
+      "kind": "actor",
+      "use": "「우기의 하루」 조연(시바견 리드·곰 그룹장, 표정별 768px 투명 PNG, 우기 그림체로 AI 생성)",
+      "bytes": 384702,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/side-cast/bear-boss-angry.png",
+      "width": 768,
+      "height": 768,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-18",
+        "job_id": "d897be50-a1e9-439c-86ba-8123b7006774",
+        "references": [
+          "side-cast/bear-boss.png (job)"
+        ],
+        "post": "흰 배경 제거(가장자리 연결 흰색 영역), 1024→768px"
+      }
+    },
+    {
+      "path": "assets/characters/side-cast/bear-boss.png",
+      "id": "characters.side-cast.bear-boss",
+      "character": "side-cast",
+      "kind": "actor",
+      "use": "「우기의 하루」 조연(시바견 리드·곰 그룹장, 표정별 768px 투명 PNG, 우기 그림체로 AI 생성)",
+      "bytes": 317507,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/side-cast/bear-boss.png",
+      "width": 768,
+      "height": 768,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-18",
+        "job_id": "b2c0c689-9232-4851-bd4e-b3c63bb24083",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/poses/cheer.png"
+        ],
+        "post": "흰 배경 제거(가장자리 연결 흰색 영역), 1024→768px"
+      }
+    },
+    {
+      "path": "assets/characters/side-cast/shiba-lead-nervous.png",
+      "id": "characters.side-cast.shiba-lead-nervous",
+      "character": "side-cast",
+      "kind": "actor",
+      "use": "「우기의 하루」 조연(시바견 리드·곰 그룹장, 표정별 768px 투명 PNG, 우기 그림체로 AI 생성)",
+      "bytes": 370947,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/side-cast/shiba-lead-nervous.png",
+      "width": 768,
+      "height": 768,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-18",
+        "job_id": "791b6bbb-c892-47eb-9901-48f6a081f35a",
+        "references": [
+          "side-cast/shiba-lead.png (job)"
+        ],
+        "post": "흰 배경 제거(가장자리 연결 흰색 영역), 1024→768px"
+      }
+    },
+    {
+      "path": "assets/characters/side-cast/shiba-lead.png",
+      "id": "characters.side-cast.shiba-lead",
+      "character": "side-cast",
+      "kind": "actor",
+      "use": "「우기의 하루」 조연(시바견 리드·곰 그룹장, 표정별 768px 투명 PNG, 우기 그림체로 AI 생성)",
+      "bytes": 344330,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/side-cast/shiba-lead.png",
+      "width": 768,
+      "height": 768,
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedream_5_5",
+        "date": "2026-12-18",
+        "job_id": "a513d647-124c-46d8-8f57-b50f624e9304",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/poses/cheer.png"
+        ],
+        "post": "흰 배경 제거(가장자리 연결 흰색 영역), 1024→768px"
+      }
     },
     {
       "path": "assets/characters/ugi-kitten/body/back.png",
