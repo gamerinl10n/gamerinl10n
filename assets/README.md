@@ -38,6 +38,8 @@ GitHub 프로필과 개인 프로젝트에서 쓰는 이미지 모음입니다. 
 
 ## 영상 제작용 공용 에셋 (2026-12-18 추가)
 
+같은 느낌으로 새로 만들 때는 **[GENERATION.md](GENERATION.md)** (생성 프롬프트·참조·후처리·디자인 기준)를 따른다.
+
 | 경로 | 내용 |
 |---|---|
 | `characters/side-cast/` | 「우기의 하루」 조연. `shiba-lead`(시바견 리드)·`shiba-lead-nervous`(당황), `bear-boss`(곰 그룹장)·`bear-boss-angry`(호통). 우기 그림체로 AI 생성, 생성 기록은 `generated.json` |
