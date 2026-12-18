@@ -248,5 +248,137 @@
     "job_id": "97ec4609-7187-4b4d-9b15-5257a50d2aa4",
     "references": [],
     "post": "1080×1920 중앙 자르기"
+  },
+  "assets/characters/ugi-kitten/actions/explain.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "c81fe3e7-7478-494d-a8b2-fff98d95e0f0",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/angry.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "26e3af7b-2e49-4f86-965f-f47638656d07",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/laugh.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "1cfdfaa1-bb9f-45fb-a962-a867e76f906d",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/cry.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "a6ed13bf-4567-4669-8f62-af7eeedd30b6",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/shocked.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "8ee231a7-6ac3-4707-aac5-66e523e7d2c0",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/facepalm.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "555c1566-911a-4f2f-bc88-3f37157966cf",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/typing.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "e7c8c70d-06e0-4543-b7c8-93e1de62a948",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/thumbsup.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "7aef1dab-ff31-4b8c-82eb-77539627ce98",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/bow.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "6cd1dbd2-889e-45fe-bc10-d8b0822b62b5",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/shrug.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "c9f748ce-5411-4ef4-a7eb-4fa5d2f52817",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/evidence.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "8f54d173-304f-4581-aee9-aa28e455fe5a",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/actions/lecture.png": {
+    "tool": "Higgsfield",
+    "model": "seedream_5_5",
+    "date": "2026-12-18",
+    "job_id": "cefe7276-be1d-42a4-8ba4-a3e83edae26b",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "post": "흰 배경 제거, 1024→768px"
   }
 }
