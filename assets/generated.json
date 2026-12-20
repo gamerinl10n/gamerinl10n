@@ -380,5 +380,21 @@
       "characters/ugi-kitten/poses/cheer.png"
     ],
     "post": "흰 배경 제거, 1024→768px"
+  },
+  "assets/characters/ugi-kitten/motion/heart-delivery/heart-delivery.gif": {
+    "tool": "Higgsfield",
+    "model": "seedance_2_6",
+    "date": "2026-12-20",
+    "job_id": "286c4554-7145-4bf1-a344-72b519daf363",
+    "references": [
+      "characters/ugi-kitten/body/front.png",
+      "characters/ugi-kitten/poses/cheer.png"
+    ],
+    "background": "투명",
+    "size": "420x420",
+    "frames": 88,
+    "duration_ms": 4780,
+    "loop": "infinite",
+    "description": "하트 배달 · 네 걸음 후 하트를 내미는 우기"
   }
 }

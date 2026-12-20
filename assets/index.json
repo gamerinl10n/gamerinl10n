@@ -1,7 +1,7 @@
 {
   "version": 1,
   "note": "scripts/build_asset_index.py가 만든다. 직접 고치지 말 것.",
-  "count": 116,
+  "count": 125,
   "items": [
     {
       "path": "assets/audio/bgm/happy-clappy-loop.wav",
@@ -805,6 +805,31 @@
       "height": 192
     },
     {
+      "path": "assets/characters/ugi-kitten/motion/heart-delivery/heart-delivery.gif",
+      "id": "characters.ugi-kitten.motion.heart-delivery.heart-delivery",
+      "character": "ugi-kitten",
+      "kind": "motion",
+      "use": "스프라이트 시트·루프 (atlas.json 좌표 참고)",
+      "bytes": 3524768,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/motion/heart-delivery/heart-delivery.gif",
+      "generated": {
+        "tool": "Higgsfield",
+        "model": "seedance_2_6",
+        "date": "2026-12-20",
+        "job_id": "286c4554-7145-4bf1-a344-72b519daf363",
+        "references": [
+          "characters/ugi-kitten/body/front.png",
+          "characters/ugi-kitten/poses/cheer.png"
+        ],
+        "background": "투명",
+        "size": "420x420",
+        "frames": 88,
+        "duration_ms": 4780,
+        "loop": "infinite",
+        "description": "하트 배달 · 네 걸음 후 하트를 내미는 우기"
+      }
+    },
+    {
       "path": "assets/characters/ugi-kitten/motion/notebook-loop/1-start.png",
       "id": "characters.ugi-kitten.motion.notebook-loop.1-start",
       "character": "ugi-kitten",
@@ -1593,6 +1618,80 @@
       "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-ts-cat/vtuber/sheets/child-no-glasses.png",
       "width": 1536,
       "height": 1024
+    },
+    {
+      "path": "assets/fonts/game-news/BlackHanSans-Regular.ttf",
+      "id": "fonts.game-news.BlackHanSans-Regular",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 979604,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/fonts/game-news/BlackHanSans-Regular.ttf"
+    },
+    {
+      "path": "assets/fonts/game-news/OFL-BlackHanSans.txt",
+      "id": "fonts.game-news.OFL-BlackHanSans",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 4399,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/fonts/game-news/OFL-BlackHanSans.txt"
+    },
+    {
+      "path": "assets/fonts/game-news/OFL-Pretendard.txt",
+      "id": "fonts.game-news.OFL-Pretendard",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 4419,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/fonts/game-news/OFL-Pretendard.txt"
+    },
+    {
+      "path": "assets/fonts/game-news/OFL-SmileySans.txt",
+      "id": "fonts.game-news.OFL-SmileySans",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 4422,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/fonts/game-news/OFL-SmileySans.txt"
+    },
+    {
+      "path": "assets/fonts/game-news/Pretendard-Black.otf",
+      "id": "fonts.game-news.Pretendard-Black",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 1559552,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/fonts/game-news/Pretendard-Black.otf"
+    },
+    {
+      "path": "assets/fonts/game-news/Pretendard-ExtraBold.otf",
+      "id": "fonts.game-news.Pretendard-ExtraBold",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 1568512,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/fonts/game-news/Pretendard-ExtraBold.otf"
+    },
+    {
+      "path": "assets/fonts/game-news/SmileySans-Oblique.ttf",
+      "id": "fonts.game-news.SmileySans-Oblique",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2629764,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/fonts/game-news/SmileySans-Oblique.ttf"
+    },
+    {
+      "path": "assets/fonts/game-news/sample.png",
+      "id": "fonts.game-news.sample",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 105627,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/fonts/game-news/sample.png",
+      "width": 2160,
+      "height": 560
     },
     {
       "path": "assets/projects/arknights-index-preview.jpg",
