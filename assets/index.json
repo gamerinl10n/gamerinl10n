@@ -1,7 +1,7 @@
 {
   "version": 1,
   "note": "scripts/build_asset_index.py가 만든다. 직접 고치지 말 것.",
-  "count": 352,
+  "count": 369,
   "items": [
     {
       "path": "assets/audio/bgm/happy-clappy-loop.wav",
@@ -3018,6 +3018,191 @@
         "source_name": "18-page04/04-proof.png",
         "size": "1122x1402"
       }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/01.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.01",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 222299,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/01.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/02.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.02",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 199162,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/02.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/03.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.03",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 222528,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/03.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/04.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.04",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 285793,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/04.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/05.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.05",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 4376098,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/05.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/06.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.06",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 244605,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/06.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/07.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.07",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 272403,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/07.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/08.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.08",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 243830,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/08.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/09.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.09",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 237868,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/09.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/10.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.10",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 238843,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/10.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/11.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.11",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 232011,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/11.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/12.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.12",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 187169,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/12.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/13.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.13",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 162604,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/13.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/14.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.14",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 156873,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/14.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/15.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.15",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 171449,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/15.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/16.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.16",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 181922,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/16.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/20-final/wugi-ep01-16.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.20-final.wugi-ep01-16",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 7636887,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/20-final/wugi-ep01-16.zip"
     },
     {
       "path": "assets/characters/ugi-kitten/episodes/ep-01/feedback/crop-1.webp",
