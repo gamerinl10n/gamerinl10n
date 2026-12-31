@@ -221,4 +221,6 @@ feedback/crop-1.webp	7134			082856aaef79c7e1fce6703b161f908ff71635b5
 02-expression/source-04.html	743000			85c0b66dabb23f4a5a2a7f2aad6c6c97a550ceef	
 16-edge-proof/05-comparison.png	774668	768	336	91943c740ecd08f6a0950e8ca264bcf3dacbbcae	
 16-edge-proof/05-proof.png	4721337	1122	1402	79335330a101b5f1dfe6e0226991d228291f36a9	
+17-delivery/05.png	4376098	1080	1350	6afba7648e9ca7a2fc9a544ba89fb92926ee87bf	
+17-delivery/ep-01-review.zip	7374609			228817685d83e7e0a22e7e0557b12a1bf4e55eea	
 ```
