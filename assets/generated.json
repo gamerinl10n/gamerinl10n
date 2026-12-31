@@ -522,5 +522,12 @@
     "date": "2026-12-31",
     "source_name": "샤워 뒤 스킨케어와 문간.png",
     "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/19-page04-test/study.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2026-12-31",
+    "source_name": "18-page04/04-proof.png",
+    "size": "1122x1402"
   }
 }

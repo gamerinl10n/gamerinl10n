@@ -1,7 +1,7 @@
 {
   "version": 1,
   "note": "scripts/build_asset_index.py가 만든다. 직접 고치지 말 것.",
-  "count": 349,
+  "count": 352,
   "items": [
     {
       "path": "assets/audio/bgm/happy-clappy-loop.wav",
@@ -2978,6 +2978,46 @@
       "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/18-page04/04-proof.png",
       "width": 1080,
       "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/19-page04-test/04-locked.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.19-page04-test.04-locked",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 285793,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/19-page04-test/04-locked.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/19-page04-test/04-pair.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.19-page04-test.04-pair",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 433121,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/19-page04-test/04-pair.png",
+      "width": 1050,
+      "height": 2102
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/19-page04-test/study.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.19-page04-test.study",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 1310196,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/19-page04-test/study.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2026-12-31",
+        "source_name": "18-page04/04-proof.png",
+        "size": "1122x1402"
+      }
     },
     {
       "path": "assets/characters/ugi-kitten/episodes/ep-01/feedback/crop-1.webp",
