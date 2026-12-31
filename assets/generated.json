@@ -396,5 +396,131 @@
     "duration_ms": 4780,
     "loop": "infinite",
     "description": "하트 배달 · 네 걸음 후 하트를 내미는 우기"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/rough-033659-0.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "우기의 고단한 하루.png",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/rough-033703-1.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "팟캐스트, 타이머, 그리고 다시 출근.png",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/rough-033706-2.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "우기와 끝없는 출근.png",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/rough-033709-3.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "우기의 지하철 출근기.png",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/rough-054155-4.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "숯빛 고양이의 졸린 표정 4컷.png",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/rough-054159-5.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "휴대폰을 보며 달리는 지친 고양이.png",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/color-055326-6.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "우기의 파스텔빛 16칸 이야기.png",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/color-081227-7.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "지하철의 초콜릿빛 아기 고양이.png",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/color-084307-8.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "졸린 고양이 두 컷 색상 정리.png",
+    "size": "1586x992"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/study-093010-9.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "후드티 고양이 정밀 선화.png",
+    "size": "1329x1183"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/study-103615-10.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "후드티 속 피곤한 눈빛.png",
+    "size": "1505x1045"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/study-104857-11.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "세 가지 포즈의 갈색 고양이.png",
+    "size": "1942x809"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/study-105406-12.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "갈색 후드 고양이 클로즈업.png",
+    "size": "1536x1024"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/study-110029-13.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "앞발로 볼 누른 갈색 고양이.png",
+    "size": "1271x1238"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/study-111022-14.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "고양이의 샤워 후 출근 준비.png",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/study-112105-15.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "졸린 갈색 고양이 선화 가이드.png",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/study-113819-16.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "후드티를 입은 졸린 초코 고양이.png",
+    "size": "1536x1024"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/00-library/study-131140-17.png": {
+    "tool": "ChatGPT",
+    "model": "미확인",
+    "date": "2026-12-31",
+    "source_name": "샤워 뒤 스킨케어와 문간.png",
+    "size": "1122x1402"
   }
 }
