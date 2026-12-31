@@ -529,5 +529,12 @@
     "date": "2026-12-31",
     "source_name": "18-page04/04-proof.png",
     "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/21-qa/rejected/10.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "20-final/10.png",
+    "size": "1122x1402"
   }
 }
