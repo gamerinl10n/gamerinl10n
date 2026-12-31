@@ -219,4 +219,6 @@ feedback/crop-1.webp	7134			082856aaef79c7e1fce6703b161f908ff71635b5
 02-expression/source-02.html	912816			d1eaabc1d2e182178cc52d709ad7f49f4ae99614	
 02-expression/source-03.html	810095			78d16c3aa4fa9d51c3f567627d8254b80dce801f	
 02-expression/source-04.html	743000			85c0b66dabb23f4a5a2a7f2aad6c6c97a550ceef	
+16-edge-proof/05-comparison.png	774668	768	336	91943c740ecd08f6a0950e8ca264bcf3dacbbcae	
+16-edge-proof/05-proof.png	4721337	1122	1402	79335330a101b5f1dfe6e0226991d228291f36a9	
 ```

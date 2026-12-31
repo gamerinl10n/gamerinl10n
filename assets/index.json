@@ -1,7 +1,7 @@
 {
   "version": 1,
   "note": "scripts/build_asset_index.py가 만든다. 직접 고치지 말 것.",
-  "count": 342,
+  "count": 344,
   "items": [
     {
       "path": "assets/audio/bgm/happy-clappy-loop.wav",
@@ -2901,6 +2901,28 @@
       "use": "",
       "bytes": 4721337,
       "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/15-local-test/05-proof.png",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/16-edge-proof/05-comparison.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.16-edge-proof.05-comparison",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 774668,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/16-edge-proof/05-comparison.png",
+      "width": 768,
+      "height": 336
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/16-edge-proof/05-proof.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.16-edge-proof.05-proof",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 4721337,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/16-edge-proof/05-proof.png",
       "width": 1122,
       "height": 1402
     },
