@@ -25,8 +25,8 @@ jobs:
           mkdir -p motion
           cat >/tmp/animate.js <<'JS'
           const {PNG}=require('pngjs'),fs=require('fs'),{once}=require('events')
-          const durations=[70,105,80,122,108,99,112,96,87,110,103,135,118,82,42,110]
-          const eyes=[[],[[149,272,191,260]],[[222,242,253,241]],[],[[51,202,75,196],[161,202,185,196],[273,202,297,196]],[[226,195,247,192],[181,348,203,341]],[],[[171,183,196,184],[171,340,196,341]],[],[[115,309,140,305]],[[174,161,195,157]],[[172,379,200,372]],[[179,206,215,203]],[[161,225,206,211]],[],[],[[223,225,254,225]]]
+          const durations=[0,70,105,80,122,108,99,112,96,87,110,103,135,118,82,42,110]
+          const eyes=[[],[[149,272,191,260]],[[222,242,253,241]],[],[[51,202,75,196],[161,202,185,196],[273,202,297,196]],[[226,195,247,192],[181,348,203,341]],[],[[171,187,196,184],[165,342,190,338]],[],[[115,309,140,305]],[[174,161,195,157]],[[172,379,200,372]],[[179,206,215,203]],[[162,222,206,210]],[],[],[[223,219,254,219]]]
           let absolute=0
           async function page(p){
           const original=PNG.sync.read(fs.readFileSync('png/'+String(p).padStart(2,'0')+'.png')).data
@@ -62,7 +62,7 @@ jobs:
            case 15:let jump=12*Math.exp(-((t-.24)**2)/.014);move(139,250,93,84,1.5*S(w*6),-jump,.025*q);move(91,358,60,53,3*S(w*9),1*q,.065*S(w*9));break
            }
            src=Buffer.from(original)
-           let close=Math.abs(f-22)<=2 || (durations[p]>90&&Math.abs(f-76)<=2)
+           let close=![5,9].includes(p)&&(Math.abs(f-22)<=2 || (durations[p]>90&&Math.abs(f-76)<=2))
            if(close)for(let [x,y,r,m] of lids){
            for(let J=-Math.ceil(r*4+2);J<=Math.ceil(r*4+2);J++)for(let I=-Math.ceil(r*4+2);I<=Math.ceil(r*4+2);I++){
            let h=I/3,v=J/3;if(h*h+v*v>(r+1.25)**2)continue
@@ -99,6 +99,41 @@ jobs:
           node /tmp/animate.js | ffmpeg -v error -f rawvideo -pix_fmt rgba -s 1080x1350 -r 30 -i - -vf "scale=896:1120:flags=lanczos,pad=1080:1920:44:322:white,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='@wugi.haru':fontsize=38:fontcolor=0x886956:x=492-tw/2:y=210,drawbox=x=148:y=1510:w=688:h=6:color=0xeadfd7:t=fill,format=yuv420p" -c:v libx264 -threads 3 -crf 16 -preset veryfast -movflags +faststart motion/art.mp4
           for n in 8 22; do montage $(for i in $(seq 1 16); do echo /tmp/$i-$n.png; done) -geometry 300x375+0+0 -tile 4x4 -quality 92 motion/$n.jpg; done
           ffprobe -v error -show_streams motion/art.mp4 >motion/art.txt
+          cat >/tmp/foley.js <<'FX'
+          const fs=require('fs'), rate=48000, data=new Float32Array(rate*53), pi=Math.PI*2
+          let seed=162
+          function noise(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/2147483648-1}
+          function sound(at,len,vol,fn){for(let i=0;i<len*rate;i++){
+          let t=i/rate;data[Math.round(at*rate)+i]+=vol*Math.min(1,i/100,(len-t)*180)*fn(t)}}
+          function ping(at,f,v,d=.3){sound(at,d,v,t=>Math.exp(-5*t/d)*Math.sin(pi*f*t))}
+          function rustle(at,d,v,alpha=.35){let a=0;sound(at,d,v,t=>(a+=alpha*(noise()-a))*Math.sin(Math.PI*t/d))}
+          function tap(at,v){ping(at,134,v,.13);rustle(at,.07,v*.76);ping(at,470,v*.23,.035)}
+          function train(at,len){let a=0,b=0;sound(at,len,.18,t=>{
+          a+=.018*(noise()-a);b+=.16*(noise()-b)
+          return Math.min(1,t*3,(len-t)*3)*(a+.13*b+.11*Math.sin(pi*73*t)+.05*Math.sin(pi*(219*t+Math.sin(t*3))))})
+          for(let t=.3;t<len-.3;t+=.86){tap(at+t,.095);tap(at+t+.145,.06)}}
+          train(0,8.45);train(16.18,7.2);train(49,3.61)
+          for(let t of [8.8,9.6,10.35])rustle(t,.46,.115,.14)
+          rustle(12.68,1.4,.046,.54)
+          for(let t of [14.5,14.85,15.2,23.65,24.1,24.55,29.44,29.82,31.1,31.78,32.46,34.6,35])tap(t,.12)
+          for(let t of [17.2,17.98,18.52])sound(t,.17,.09,x=>Math.sin(pi*(560*x+1400*x*x))*Math.exp(-22*x))
+          for(let t of [26.46,26.65]){ping(t,1320,.14,.86);ping(t,1992,.05,.6);ping(t,3290,.03,.53)}
+          for(let i=0;i<10;i++)tap(26.96+i*.208,.102)
+          for(let t of [33.23,33.86]){tap(t,.126);ping(t,802,.063,.28);ping(t,1213,.038,.25)}
+          for(let i=0;i<18;i++){if(i===9||i===10)continue;let t=36.58+i*.134+noise()*.04;ping(t,380+noise()*110,.072,.053);rustle(t,.043,.092,.61)}
+          rustle(39.21,.47,.074)
+          tap(42.32,.068);rustle(44.86,.75,.06,.11)
+          for(let t of [47.61,48.18])for(let k=0;k<3;k++)sound(t+.126*k,.085,.083,x=>Math.sin(pi*1050*x)+.22*Math.sin(pi*2100*x))
+          let bytes=Buffer.alloc(1579*1600*2)
+          for(let i=0;i<bytes.length/2;i++)bytes.writeInt16LE(Math.round(Math.tanh(data[i]*1.78)*32766),i*2)
+          fs.writeFileSync('/tmp/effects.raw',bytes)
+          FX
+          node /tmp/foley.js
+          ffmpeg -v error -i motion/art.mp4 -f s16le -ar 48000 -ac 1 -i /tmp/effects.raw -c:v copy -c:a aac -b:a 128k -movflags faststart motion/insta-wugi-01.mp4
+          ffmpeg -v error -xerror -i motion/insta-wugi-01.mp4 -f null -
+          ffprobe -v error -show_streams motion/insta-wugi-01.mp4 >motion/check.txt
+          grep -q 'nb_frames=1579' motion/check.txt
+          ffmpeg -v error -i motion/insta-wugi-01.mp4 -vn -ar 16000 motion/listen.wav
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add --sparse motion
