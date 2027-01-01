@@ -1,0 +1,53 @@
+name: Wugi episode 01 vertical cut
+on:
+  push:
+    branches: [media/insta-wugi-reel-01]
+    paths: [.github/workflows/wugi-01.yml]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            assets/characters/ugi-kitten/episodes/ep-01/43-pencil/png
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg python3-pil fonts-dejavu-core
+      - run: |
+          set -eu
+          cd assets/characters/ugi-kitten/episodes/ep-01/43-pencil
+          mkdir -p reel
+          /usr/bin/python3 - <<'PY'
+          from PIL import Image,ImageDraw,ImageFont
+          import subprocess
+          durations=[70,105,80,122,108,99,112,96,87,110,103,135,118,82,42,110]
+          font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',38)
+          for i,n in enumerate(durations,1):
+              a=Image.open(f'png/{i:02}.png').convert('RGB')
+              assert a.size==(1080,1350)
+              bg=Image.new('RGB',(1080,1920),'white')
+              d=ImageDraw.Draw(bg)
+              d.text((492,232),'@wugi.haru',font=font,fill='#886956',anchor='mm')
+              for j in range(16):
+                  x=154+43*j
+                  d.rounded_rectangle((x,1530,x+30,1540),5,fill='#87624e' if j<i else '#e9e2d9')
+              bg.save('/tmp/base.png')
+              a.save('/tmp/art.png')
+              z=f'1.045-0.045*on/{n-1}' if i%2==0 else f'1+0.045*on/{n-1}'
+              filt=f"[1:v]scale=3600:4500:flags=lanczos,zoompan=z='{z}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':d={n}:s=900x1126:fps=30[art];[0:v][art]overlay=42:324:shortest=1,format=yuv420p"
+              subprocess.run(['ffmpeg','-loglevel','error','-y','-loop','1','-framerate','30','-i','/tmp/base.png','-i','/tmp/art.png','-filter_complex',filt,'-frames:v',str(n),'-c:v','libx264','-threads','3','-preset','veryfast','-crf','17',f'/tmp/{i:02}.mp4'],check=True)
+              with open('/tmp/list','a') as f: print(f"file '/tmp/{i:02}.mp4'",file=f)
+          PY
+          ffmpeg -v error -f concat -safe 0 -i /tmp/list -c copy -movflags +faststart reel/wugi-01.mp4
+          ffmpeg -v error -xerror -i reel/wugi-01.mp4 -f null -
+          ffprobe -v error -show_streams reel/wugi-01.mp4 >reel/check.txt
+          ffmpeg -v error -i reel/wugi-01.mp4 -vf "select='eq(pict_type,I)',scale=270:480,tile=4x4" -frames:v 1 reel/check.jpg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse reel
+          git commit -m 'Render vertical episode 01 and check playback'
+          git push origin HEAD:media/insta-wugi-reel-01
