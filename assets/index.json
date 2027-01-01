@@ -1,7 +1,7 @@
 {
   "version": 1,
   "note": "scripts/build_asset_index.py가 만든다. 직접 고치지 말 것.",
-  "count": 404,
+  "count": 446,
   "items": [
     {
       "path": "assets/audio/bgm/happy-clappy-loop.wav",
@@ -3593,6 +3593,604 @@
       "use": "",
       "bytes": 7760621,
       "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/21-release/wugi-ep01-16.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/01.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.01",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2449522,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/01.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/02.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.02",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2396664,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/02.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/03.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.03",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2487045,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/03.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/04.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.04",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2248100,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/04.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/06.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.06",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 1921742,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/06.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/07.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.07",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2744950,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/07.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/08.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.08",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2374403,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/08.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/09.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.09",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2437650,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/09.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/10.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.10",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2352865,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/10.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/11.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.11",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2427654,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/11.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/12.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.12",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2474407,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/12.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/13.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.13",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2358922,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/13.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/14.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.14",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2217959,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/14.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/15.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.15",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2245773,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/15.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-masters/16.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-masters.16",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2230912,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-masters/16.png",
+      "width": 1122,
+      "height": 1402,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1122x1402"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-qa/01-06.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-qa.01-06",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 466583,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-qa/01-06.png",
+      "width": 900,
+      "height": 1050
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-qa/07-11.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-qa.07-11",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 474047,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-qa/07-11.png",
+      "width": 900,
+      "height": 1050
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-qa/12-16.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-qa.12-16",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 433234,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-qa/12-16.png",
+      "width": 900,
+      "height": 1050
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-qa/preview.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-qa.preview",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 1028084,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-qa/preview.png",
+      "width": 864,
+      "height": 1080
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/10.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-qa.rejected.10",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2792361,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/10.png",
+      "width": 1123,
+      "height": 1400,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1123x1400"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/11.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-qa.rejected.11",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2288912,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/11.png",
+      "width": 1123,
+      "height": 1400,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1123x1400"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/12.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-qa.rejected.12",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 3004766,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/12.png",
+      "width": 1123,
+      "height": 1400,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1123x1400"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/14.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-qa.rejected.14",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2699263,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/14.png",
+      "width": 1123,
+      "height": 1400,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1123x1400"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/15.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-qa.rejected.15",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2366898,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/15.png",
+      "width": 1123,
+      "height": 1400,
+      "generated": {
+        "tool": "ChatGPT",
+        "model": "image_gen",
+        "date": "2027-01-01",
+        "source_name": "21-release reference",
+        "size": "1123x1400"
+      }
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/01-08.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.01-08",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 8833304,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/01-08.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/01.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.01",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 635496,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/01.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/02.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.02",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 541436,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/02.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/03.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.03",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 664853,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/03.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/04.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.04",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 454442,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/04.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/05.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.05",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 4376098,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/05.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/06.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.06",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 649729,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/06.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/07.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.07",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 827535,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/07.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/08.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.08",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 682989,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/08.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/09-16.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.09-16",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 4246122,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/09-16.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/09.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.09",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 598109,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/09.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/10.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.10",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 620929,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/10.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/11.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.11",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 694203,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/11.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/12.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.12",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 481185,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/12.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/13.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.13",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 453492,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/13.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/14.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.14",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 452169,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/14.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/15.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.15",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 482586,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/15.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/22-review/16.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.22-review.16",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 462723,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/22-review/16.png",
+      "width": 1080,
+      "height": 1350
     },
     {
       "path": "assets/characters/ugi-kitten/episodes/ep-01/feedback/crop-1.webp",

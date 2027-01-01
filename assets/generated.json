@@ -536,5 +536,145 @@
     "date": "2027-01-01",
     "source_name": "20-final/10.png",
     "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/01.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/02.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/03.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/04.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/06.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/07.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/08.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/09.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/10.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/10.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1123x1400"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/11.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/11.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1123x1400"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/12.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/12.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1123x1400"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/13.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/14.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/14.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1123x1400"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/15.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-qa/rejected/15.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1123x1400"
+  },
+  "assets/characters/ugi-kitten/episodes/ep-01/22-masters/16.png": {
+    "tool": "ChatGPT",
+    "model": "image_gen",
+    "date": "2027-01-01",
+    "source_name": "21-release reference",
+    "size": "1122x1402"
   }
 }
