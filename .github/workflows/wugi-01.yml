@@ -36,16 +36,25 @@ jobs:
                   x=154+43*j
                   d.rounded_rectangle((x,1530,x+30,1540),5,fill='#87624e' if j<i else '#e9e2d9')
               bg.save('/tmp/base.png')
-              a.save('/tmp/art.png')
+              # Native artwork stays inside the frame even at the closest point.
+              art=Image.new('RGB',(1152,1440),'white')
+              art.paste(a,(36,45))
+              art.save('/tmp/art.png')
+              reveals={4:[(114,132,124,184,23),(238,132,122,184,44)],5:[(0,281,360,169,46)],7:[(0,249,360,201,42)],10:[(0,241,360,209,39)],11:[(0,268,360,182,42)]}
               z=f'1.045-0.045*on/{n-1}' if i%2==0 else f'1+0.045*on/{n-1}'
-              filt=f"[1:v]scale=3600:4500:flags=lanczos,zoompan=z='{z}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':d={n}:s=900x1126:fps=30[art];[0:v][art]overlay=42:324:shortest=1,format=yuv420p"
+              if i in reveals: z="1"
+              filt=f"[1:v]scale=3600:4500:flags=lanczos,zoompan=z='{z}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':d={n}:s=960x1200:fps=30[art];[0:v][art]overlay=12:286:shortest=1"
+              for x,y,w,h,at in reveals.get(i,[]):
+                  filt+=f",drawbox=x={int(42+2.5*x)}:y={int(323.5+2.5*y)}:w={int(w*2.5)+2}:h={int(h*2.5)+2}:color=white:t=fill:enable='lt(n,{at})'"
+              filt+=",format=yuv420p"
               subprocess.run(['ffmpeg','-loglevel','error','-y','-loop','1','-framerate','30','-i','/tmp/base.png','-i','/tmp/art.png','-filter_complex',filt,'-frames:v',str(n),'-c:v','libx264','-threads','3','-preset','veryfast','-crf','17',f'/tmp/{i:02}.mp4'],check=True)
               with open('/tmp/list','a') as f: print(f"file '/tmp/{i:02}.mp4'",file=f)
           PY
           ffmpeg -v error -f concat -safe 0 -i /tmp/list -c copy -movflags +faststart reel/wugi-01.mp4
           ffmpeg -v error -xerror -i reel/wugi-01.mp4 -f null -
           ffprobe -v error -show_streams reel/wugi-01.mp4 >reel/check.txt
-          ffmpeg -v error -i reel/wugi-01.mp4 -vf "select='eq(pict_type,I)',scale=270:480,tile=4x4" -frames:v 1 reel/check.jpg
+          ffmpeg -v error -i reel/wugi-01.mp4 -vf "select='eq(n,64)+eq(n,169)+eq(n,249)+eq(n,371)+eq(n,479)+eq(n,578)+eq(n,690)+eq(n,786)+eq(n,873)+eq(n,983)+eq(n,1086)+eq(n,1221)+eq(n,1339)+eq(n,1421)+eq(n,1463)+eq(n,1573)',scale=270:480,tile=4x4" -frames:v 1 reel/check.jpg
+          ffmpeg -v error -i reel/wugi-01.mp4 -vf "select='eq(n,260)+eq(n,281)+eq(n,390)+eq(n,595)+eq(n,900)+eq(n,1002)',scale=360:640,tile=3x2" -frames:v 1 reel/beats.jpg
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add --sparse reel
