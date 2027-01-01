@@ -15,7 +15,7 @@ jobs:
           sparse-checkout: |
             assets/characters/ugi-kitten/episodes/ep-01/43-pencil/png
       - run: |
-          sudo apt-get update -qq
+          if ! command -v ffmpeg; then sudo apt-get update -qq; fi
           sudo apt-get install -y ffmpeg python3-pil fonts-dejavu-core
       - run: |
           set -eu
@@ -40,7 +40,7 @@ jobs:
               art=Image.new('RGB',(1152,1440),'white')
               art.paste(a,(36,45))
               art.save('/tmp/art.png')
-              reveals={4:[(114,132,124,184,23),(238,132,122,184,44)],5:[(0,281,360,169,46)],7:[(0,249,360,201,42)],10:[(0,241,360,209,39)],11:[(0,268,360,182,42)]}
+              reveals={4:[],5:[(0,281,360,169,46)],7:[(0,249,360,201,42)],10:[(0,241,360,209,39)],11:[(0,268,360,182,42)]}
               z=f'1.045-0.045*on/{n-1}' if i%2==0 else f'1+0.045*on/{n-1}'
               if i in reveals: z="1"
               filt=f"[1:v]scale=3600:4500:flags=lanczos,zoompan=z='{z}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':d={n}:s=960x1200:fps=30[art];[0:v][art]overlay=12:286:shortest=1"
