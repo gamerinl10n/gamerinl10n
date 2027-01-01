@@ -1,7 +1,7 @@
 {
   "version": 1,
   "note": "scripts/build_asset_index.py가 만든다. 직접 고치지 말 것.",
-  "count": 511,
+  "count": 569,
   "items": [
     {
       "path": "assets/audio/bgm/happy-clappy-loop.wav",
@@ -4890,6 +4890,592 @@
       "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/24-vector/16.svg",
       "width": 3240,
       "height": 4050
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/01.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.01.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 62534,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/01.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/02.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.02.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 50692,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/02.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/03.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.03.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 55720,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/03.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/04.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.04.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 73651,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/04.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/05.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.05.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 21815,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/05.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/06.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.06.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 63611,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/06.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/07.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.07.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 60554,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/07.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/08.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.08.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 46791,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/08.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/09.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.09.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 58059,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/09.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/10.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.10.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 64822,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/10.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/11.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.11.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 57525,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/11.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/12.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.12.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 60435,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/12.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/13.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.13.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 49380,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/13.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/14.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.14.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 44167,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/14.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/15.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.15.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 53031,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/15.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/16.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.16.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 47263,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/16.png",
+      "width": 732,
+      "height": 332
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/check.mjs",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.check.mjs",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2288,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/check.mjs"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-qa/evidence.json",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-qa.evidence.json",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 11471,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-qa/evidence.json"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/01-04.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.01-04.zip",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2126950,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/01-04.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/01.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.01.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 609030,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/01.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/02.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.02.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 488761,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/02.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/03.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.03.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 732950,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/03.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/04.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.04.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 295835,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/04.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/05-08.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.05-08.zip",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2359123,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/05-08.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/05.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.05.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 218124,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/05.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/06.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.06.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 626028,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/06.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/07.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.07.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 812134,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/07.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/08.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.08.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 702463,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/08.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/09-12.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.09-12.zip",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2300806,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/09-12.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/09.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.09.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 609640,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/09.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/10.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.10.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 614930,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/10.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/11.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.11.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 625257,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/11.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/12.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.12.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 450605,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/12.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/13-16.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.13-16.zip",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 1721144,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/13-16.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/13.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.13.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 386368,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/13.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/14.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.14.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 443647,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/14.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/15.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.15.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 468440,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/15.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-review/16.png",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-review.16.png",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 422315,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-review/16.png",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/01-04.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.01-04.zip",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 3524825,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/01-04.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/01.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.01.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 978956,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/01.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/02.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.02.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 852414,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/02.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/03.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.03.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 987371,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/03.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/04.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.04.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 705710,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/04.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/05-08.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.05-08.zip",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 3356430,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/05-08.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/05.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.05.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 103566,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/05.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/06.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.06.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 1011687,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/06.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/07.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.07.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 1237752,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/07.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/08.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.08.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 1003051,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/08.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/09-12.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.09-12.zip",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 3694184,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/09-12.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/09.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.09.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 925283,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/09.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/10.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.10.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 947513,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/10.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/11.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.11.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 1080778,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/11.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/12.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.12.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 740236,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/12.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/13-16.zip",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.13-16.zip",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 2857420,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/13-16.zip"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/13.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.13.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 694400,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/13.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/14.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.14.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 680417,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/14.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/15.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.15.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 743075,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/15.svg"
+    },
+    {
+      "path": "assets/characters/ugi-kitten/episodes/ep-01/25-vector/16.svg",
+      "id": "characters.ugi-kitten.episodes.ep-01.25-vector.16.svg",
+      "character": null,
+      "kind": "other",
+      "use": "",
+      "bytes": 739154,
+      "raw_url": "https://raw.githubusercontent.com/gamerinl10n/gamerinl10n/master/assets/characters/ugi-kitten/episodes/ep-01/25-vector/16.svg"
     },
     {
       "path": "assets/characters/ugi-kitten/episodes/ep-01/feedback/crop-1.webp",

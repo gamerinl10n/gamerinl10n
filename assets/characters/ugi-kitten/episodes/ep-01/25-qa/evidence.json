@@ -1,0 +1,606 @@
+[
+  {
+    "page": 1,
+    "base": "269b21b3e9c56424956117530a684452dd12cb6b",
+    "png": "74d25fa84876ab1bb6f6f74fe37c48f05566ee48",
+    "svg": "ec6ffb61a9fe410a169ab0b289dd450074031d6c",
+    "proof": "c08058156fdd93688c315370c6757e67599fbc58",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 146524,
+    "outside": 0,
+    "boxes": [
+      [
+        340,
+        490,
+        390,
+        630
+      ]
+    ],
+    "samples": [
+      [
+        144,
+        200
+      ],
+      [
+        191,
+        359
+      ]
+    ],
+    "notes": "손잡이와 앞발, 눈동자 각도"
+  },
+  {
+    "page": 2,
+    "base": "3b4d49aa8d0238cf34b03e3c7c9d05212f650786",
+    "png": "3fa842930e15711524e0b002f34572208c822a3c",
+    "svg": "a483ab90d665fae8b4235fd2b0f8d0b13c986eea",
+    "proof": "ec6033937f5b3784f919519fe1c1098a11792f45",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 199923,
+    "outside": 0,
+    "boxes": [
+      [
+        210,
+        520,
+        360,
+        575
+      ],
+      [
+        590,
+        545,
+        270,
+        360
+      ]
+    ],
+    "samples": [
+      [
+        114,
+        332
+      ],
+      [
+        67,
+        165,
+        1
+      ]
+    ],
+    "notes": "등과 반사상, 눈 밝기 조정"
+  },
+  {
+    "page": 3,
+    "base": "027218a82bbcc31087b99fa5cbba81b538906aa5",
+    "png": "d11c6c23d494aa56e80bb17fc56f0f30faf3f8a7",
+    "svg": "3148a7743e5f56f27560eb75614b91f66727a299",
+    "proof": "78589e8bf3e8d269a64ada1b657f3e2a6eca5eb4",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 11358,
+    "outside": 0,
+    "boxes": [
+      [
+        610,
+        370,
+        150,
+        255
+      ]
+    ],
+    "samples": [
+      [
+        19,
+        43
+      ],
+      [
+        19,
+        119
+      ]
+    ],
+    "notes": "손잡이에 걸린 앞발과 소매"
+  },
+  {
+    "page": 4,
+    "base": "2f4b186c96e264b277a961d2610a8b9a584ef9bc",
+    "png": "a9232077200511f64c5827aa513e07537751d768",
+    "svg": "1594e91c40de3d5cfdbd63dee081916d250cf62b",
+    "proof": "27039f9a29d3311ee2ea01accbb5586346ed5585",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 177597,
+    "outside": 0,
+    "boxes": [
+      [
+        50,
+        442,
+        240,
+        350
+      ],
+      [
+        375,
+        432,
+        305,
+        465
+      ],
+      [
+        695,
+        430,
+        307,
+        466
+      ]
+    ],
+    "samples": [
+      [
+        85,
+        146
+      ],
+      [
+        85,
+        237,
+        1
+      ]
+    ],
+    "notes": "세 자세의 눈과 옷깃, 눈 폭 차이 남음"
+  },
+  {
+    "page": 5,
+    "base": "803d47ce086b9e275cd345f7319d63515ac0b706",
+    "png": "803d47ce086b9e275cd345f7319d63515ac0b706",
+    "svg": "c08faabdb51c604fac2a3ee9516f250815711e95",
+    "proof": "007b32e5fd2a52ce3f651dba719576f676a18a4c",
+    "kind": "original-05",
+    "raster": false,
+    "trace": false,
+    "review": "pass",
+    "proportions": true,
+    "expression": true,
+    "changed": 0,
+    "outside": 0,
+    "boxes": [
+      [
+        562,
+        365,
+        335,
+        425
+      ]
+    ],
+    "samples": [
+      [
+        146,
+        181
+      ],
+      [
+        132,
+        282
+      ]
+    ],
+    "notes": "11-redraw 기준 파일 그대로"
+  },
+  {
+    "page": 6,
+    "base": "e8e1d323d03ae19f61c7fe135551ac79f7a4300d",
+    "png": "d36227ecea5cff8f1123aed2d1c55ad3c22e4c31",
+    "svg": "2b570ca1b69e72216cf0008ab31c9331645d8086",
+    "proof": "25beaead840104a5e8ae7b112fc439d750facea4",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 158591,
+    "outside": 0,
+    "boxes": [
+      [
+        320,
+        542,
+        440,
+        564
+      ]
+    ],
+    "samples": [
+      [
+        211,
+        222
+      ],
+      [
+        167,
+        394
+      ]
+    ],
+    "notes": "찡그린 눈과 입, 후드 끈"
+  },
+  {
+    "page": 7,
+    "base": "94d38967378cff6bf13fc7e121a10524fdce4ea1",
+    "png": "265eae1a217f4a303f1d2f44dbfbe1e90188021a",
+    "svg": "9770c17fa00cff663d4440b6c2a54e3892ed17be",
+    "proof": "d99a7e01c5a0dad904430d474e87fb781610484e",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 111321,
+    "outside": 0,
+    "boxes": [
+      [
+        433,
+        440,
+        280,
+        320
+      ],
+      [
+        440,
+        880,
+        278,
+        302
+      ]
+    ],
+    "samples": [
+      [
+        96,
+        157
+      ],
+      [
+        86,
+        220,
+        1
+      ]
+    ],
+    "notes": "두 컷의 눈과 후드 중앙 보정"
+  },
+  {
+    "page": 8,
+    "base": "a33234e83011eee88f5ebd23936ab7d0e7a7f97a",
+    "png": "62f696c738f107c30964d3911fe85ce3290be66f",
+    "svg": "697a53a71e9019598eb0f0ca89b6d542c148c57b",
+    "proof": "276914caa5b0769709b58398f79bab5081702c74",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 69649,
+    "outside": 0,
+    "boxes": [
+      [
+        166,
+        740,
+        273,
+        432
+      ]
+    ],
+    "samples": [
+      [
+        51,
+        64
+      ],
+      [
+        95,
+        288
+      ]
+    ],
+    "notes": "뒷머리와 배낭 버클"
+  },
+  {
+    "page": 9,
+    "base": "e09a247a29a66afc2c41799deba136f02bdf80ed",
+    "png": "e94bf036d5b9c7a124f63c56d45e66e07f9e7034",
+    "svg": "460a04b5b754cdac087dd3ceb6fa194b24f006f1",
+    "proof": "e4b4050f82b84b71d23cd6866e05415273e0ab5d",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 99141,
+    "outside": 0,
+    "boxes": [
+      [
+        80,
+        702,
+        430,
+        497
+      ]
+    ],
+    "samples": [
+      [
+        248,
+        174
+      ],
+      [
+        253,
+        260
+      ]
+    ],
+    "notes": "휴대폰 경계와 오른쪽 홍채 보정"
+  },
+  {
+    "page": 10,
+    "base": "96f720f28d18719a60befae5707e92897a692a22",
+    "png": "ade170ab48b6b25fcd9d7571dbe7319c7580ae19",
+    "svg": "8f47dff73f1c5f1b8dfad2fefa3095ad155814bd",
+    "proof": "f3b90b571537fbd402796d5070863416e8113bdf",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 88003,
+    "outside": 0,
+    "boxes": [
+      [
+        432,
+        426,
+        234,
+        324
+      ],
+      [
+        438,
+        849,
+        364,
+        350
+      ]
+    ],
+    "samples": [
+      [
+        77,
+        99
+      ],
+      [
+        68,
+        129,
+        1
+      ]
+    ],
+    "notes": "두 자세의 눈과 발끝"
+  },
+  {
+    "page": 11,
+    "base": "293411d7a77d71abb5ebcaed450b821fc54899af",
+    "png": "03d61221df44dd60cdc869dd699f1189f1467dc8",
+    "svg": "c102ee60d21014ce9b123f4e47d64db95edaf674",
+    "proof": "8e69f60bf84032e38e04671726137e7bd7f62c6b",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 187222,
+    "outside": 0,
+    "boxes": [
+      [
+        356,
+        331,
+        403,
+        454
+      ],
+      [
+        307,
+        827,
+        359,
+        453
+      ]
+    ],
+    "samples": [
+      [
+        154,
+        144
+      ],
+      [
+        143,
+        162,
+        1
+      ]
+    ],
+    "notes": "두 자세의 눈썹, 팔과 입"
+  },
+  {
+    "page": 12,
+    "base": "533695a0061515c721380f006f4895eb6f467bc4",
+    "png": "d6973005b7557da33fc15f4b94cdae77f6642142",
+    "svg": "7abbfc2f023ebaa5624cee9bd261f65cf1bc1cc2",
+    "proof": "6ba8847404d2b452b444fbff1188e4daecf27972",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 118941,
+    "outside": 0,
+    "boxes": [
+      [
+        422,
+        387,
+        369,
+        493
+      ]
+    ],
+    "samples": [
+      [
+        109,
+        242
+      ],
+      [
+        139,
+        358
+      ]
+    ],
+    "notes": "책 경계와 아래 눈꺼풀 재정리"
+  },
+  {
+    "page": 13,
+    "base": "d8ce3c6c121523c3eea118c01a32e0854d2cce16",
+    "png": "0de7eac864f9ad34e0c257d148740a6109096c47",
+    "svg": "6aa411cc2ceecf8934a7783aa1e9f6fa53146add",
+    "proof": "882c53488e2308104e31a3472b6550006df9b203",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 200558,
+    "outside": 0,
+    "boxes": [
+      [
+        283,
+        347,
+        480,
+        616
+      ]
+    ],
+    "samples": [
+      [
+        250,
+        327
+      ],
+      [
+        258,
+        476
+      ]
+    ],
+    "notes": "휴대폰 경계와 앞발"
+  },
+  {
+    "page": 14,
+    "base": "f81bf37f2b67faf6bd0a2f1b0ce10c29717fcfe7",
+    "png": "4f91b492a7415b4ac1dc20e18fe8f88c6d091e8b",
+    "svg": "45cd923c20cbc7db319868d310b4021906cb66a3",
+    "proof": "46ddd62927a8ec179e02fc9509e32c7f557c4188",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 111343,
+    "outside": 0,
+    "boxes": [
+      [
+        199,
+        485,
+        423,
+        471
+      ],
+      [
+        722,
+        719,
+        180,
+        140
+      ]
+    ],
+    "samples": [
+      [
+        145,
+        244
+      ],
+      [
+        109,
+        344
+      ]
+    ],
+    "notes": "감은 눈과 이불, 꼬리"
+  },
+  {
+    "page": 15,
+    "base": "dc3793fd2a86a8d566a245e81e341ad70fc6617f",
+    "png": "8c7dc11a260716e8f627cd154a0d39d59f194e1b",
+    "svg": "6d7ad32f9879a7c399ef2c2f7d72aaea5ed21ee5",
+    "proof": "2e96b74152039fc754e19070f7ba1681af11017f",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 110456,
+    "outside": 0,
+    "boxes": [
+      [
+        198,
+        475,
+        440,
+        467
+      ],
+      [
+        742,
+        740,
+        195,
+        162
+      ]
+    ],
+    "samples": [
+      [
+        184,
+        229
+      ],
+      [
+        202,
+        350
+      ]
+    ],
+    "notes": "벌린 눈과 앞발, 꼬리"
+  },
+  {
+    "page": 16,
+    "base": "98e9d61d1b9c683d974e6b857a8e1d7f2096f1bc",
+    "png": "c2d7ca88110eb021d20d6e439ca46416d816f8f8",
+    "svg": "121f5f00690a587b0568e86fbe0556fd29d925ba",
+    "proof": "69ed9071955bca7aabd08714f041cb8979b9038d",
+    "kind": "manual-overlay",
+    "raster": true,
+    "trace": false,
+    "review": "hold",
+    "proportions": null,
+    "expression": null,
+    "changed": 200789,
+    "outside": 0,
+    "boxes": [
+      [
+        202,
+        476,
+        361,
+        588
+      ],
+      [
+        575,
+        495,
+        280,
+        372
+      ]
+    ],
+    "samples": [
+      [
+        135,
+        325
+      ],
+      [
+        74,
+        171,
+        1
+      ]
+    ],
+    "notes": "등과 반사상, 02와 공통 경로 사용"
+  }
+]
